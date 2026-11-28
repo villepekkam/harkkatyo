@@ -186,6 +186,11 @@ h3 {
     height: 600px;
     object-fit: cover;
     object-position: center 45%;
+    background-color: #5f3232;
+}
+
+.etusivu-kuva figcaption {
+    padding-left: 20px;
 }
 
 /* *************************************************************************************************************************************************************************
@@ -210,7 +215,7 @@ pitää löytyä ensimmäisenä. Vapaaottelun uusille seuraajille alemmas tietoa
     /* gap on näin iso, koska haluan sivupalkkia erilleen muusta sisällöstä */
     max-width: 1200px;
     margin: 0 auto;
-    padding: 40px;
+    padding: 20px;
 }
 
 .main-pfl {
@@ -237,7 +242,7 @@ pitää löytyä ensimmäisenä. Vapaaottelun uusille seuraajille alemmas tietoa
         "tulevat"
         "mennet";
     gap: 100px;
-    max-width: 600px;
+    max-width: 100%;
     margin: 0;
 }
 
@@ -300,6 +305,7 @@ pitää löytyä ensimmäisenä. Vapaaottelun uusille seuraajille alemmas tietoa
 .naiset h4 {
     padding-bottom: 20px;
 }
+
 
 /* *************************************************************************************************************************************************************************
 karate-combat.html sivun asetukset
@@ -461,6 +467,10 @@ Muuuten tänne ei varmaan muuta tule kuin jokin kuva ehkä. */
 
 .nyrkkeily-video {
     grid-area: nyrkkeily-video;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
 }
 
 .otsikko-lomake {
@@ -574,4 +584,130 @@ tbody tr:nth-child(even) {
 
 thead {
     background-color: rgb(233, 195, 146);
+}
+
+/**************************************************************************************************************************************************
+ Responsiivisuusasetukset 
+
+ HUOM! En halunnut tehdä hampurilaisvalikkoa, sillä vihaan sen käyttämistä puhelimella ja varsinkin, kun minulla on alavalintoja valintojen alla.
+ ***************************************************************************************************************************************************/
+@media (max-width: 900px) {
+
+    /* Tähän tulee yleiset taulukon asetukset. Eli käytetään samaa sekä PFL että Karate Combat sivulla */
+    table {
+        width: 100%;
+        table-layout: fixed;
+        font-size: 0.8rem;
+    }
+
+    th,
+    td {
+        padding: 4px;
+        overflow-wrap: anywhere;
+    }
+
+    /* Tähän tulee PFL sivun asetukset */
+    .container-pfl {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "main-pfl";
+    }
+
+    .esittely-teksti {
+        font-size: 1.0rem;
+        max-height: 65%;
+        overflow-y: auto;
+    }
+
+    .sivupalkki {
+        display: none;
+    }
+
+    /* Tästä alkaa Karate Combat sivun asetukset */
+    .main-kc {
+        grid-template-columns: 1fr;
+    }
+
+    /* Tähän tulee lomake sivun asetukset */
+    .main-lomake {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "otsikko-lomake"
+            "nyrkkeily-video"
+            "lomake-taytto";
+    }
+
+    .lomake-taytto {
+        max-width: 100%;
+        justify-content: left;
+        padding-left: 0;
+    }
+}
+
+@media (max-width: 680px) {
+
+    /* Poistetaan videon näkyvyys mobiilissa. Koska HTML on määritetty, että sen koko on 640px leveä, niin se rikkoo tämän näkymän. */
+    .nyrkkeily-video {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+
+    /* Tähän tulee yleiset taulukon asetukset. Eli käytetään samaa sekä PFL että Karate Combat sivulla */
+    table {
+        width: 100%;
+        table-layout: fixed;
+        font-size: 0.8rem;
+    }
+
+    th,
+    td {
+        padding: 4px;
+        overflow-wrap: anywhere;
+    }
+
+    .container-pfl {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "main-pfl";
+        padding: 10px;
+    }
+
+    /* Poistetaan sivupalkki pienessä ruudussa, koska siinä ei ole järkeä tässä koossa */
+    .sivupalkki {
+        display: none;
+    }
+
+    /* Esittelyteksilaatikon peinentämistä sekä ostikon ja tekstiosan marginin pienentäminen jotta istuu nätimmin pieneen näyttöön */
+    .esittely-teksti {
+        font-size: 0.8rem;
+        padding: 10;
+        max-height: 65%;
+        overflow-y: auto;
+    }
+
+    .esittely-teksti h2 {
+        margin-bottom: 5px;
+    }
+
+    /* Poistetaan mestari container näkyvistä koska se näyttää kamalalta pienessä ruudussa */
+    .mestarit-container {
+        display: none;
+    }
+
+    /* Tästä alkaa Karate Combat sivun asetukset */
+    .tapahtumat-container-kc {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "tulevat-kc"
+            "menneet-kc";
+    }
+
+    /* Tästä alkaa lomakesivun asetukset */
+
+    form {
+
+        font-size: 0.8rem;
+    }
 }

@@ -9,6 +9,8 @@
     <link rel="icon" href="kuvat/logo/icon.svg" type="image/svg+xml">
 </head>
 
+<!-- Koodi tarkastettu validator.w3.org. Kaikki error kohdat korjattu. Muutama warning jäi, jotka en kokenut merkittäviksi. -->
+
 <body>
     <header class="header">
         <section id="logo">
@@ -32,7 +34,7 @@
                     <a href="#muut-organisaatiot">Muut organisaatiot</a>
                     <ul class="pudotusvalikko-valikko">
                         <li><a href="karate-combat.html">Karate Combat</a></li>
-                        <li><a href="Ice Cage">Ice Cage</a></li>
+                        <li><a href="ice-cage">Ice Cage</a></li>
                     </ul>
                 </li>
                 <li><a href="lomake.html">Ehdota tapahtumia</a></li>
@@ -47,9 +49,11 @@
                     <h3>Tulevat tapahtumat</h3>
                     <table>
                         <thead>
-                            <th>Tapahtuma</th>
-                            <th>Päivämäärä</th>
-                            <th>Kellonaika Suomessa</th>
+                            <tr>
+                                <th>Tapahtuma</th>
+                                <th>Päivämäärä</th>
+                                <th>Kellonaika Suomessa</th>
+                            </tr>
                         </thead>
                         <tbody>
                             <tr>
@@ -79,9 +83,11 @@
                     <h3>Menneet tapahtumat</h3>
                     <table>
                         <thead>
-                            <th>Tapahtuma</th>
-                            <th>Päivämäärä</th>
-                            <th>Täältä löytyy tallenne</th>
+                            <tr>
+                                <th>Tapahtuma</th>
+                                <th>Päivämäärä</th>
+                                <th>Täältä löytyy tallenne</th>
+                            </tr>
                         </thead>
                         <tbody>
                             <tr>
@@ -133,21 +139,23 @@
                 </section>
                 <!-- Kuvien kokoa pienennetty ja eri skaalauksia kuvista. -->
                 <section class="pfl-hanskat">
-                    <picture>
-                        <source type="image/avif" srcset="kuvat/pfl_hanskat_v2.avif 4004w,
+                    <figure>
+                        <picture>
+                            <source type="image/avif" srcset="kuvat/pfl_hanskat_v2.avif 4004w,
                                 kuvat/pfl_hanskat_v2_1280.avif 1280w,
                                 kuvat/pfl_hanskat_v2_640.avif 640w" sizes="100vw">
 
-                        <source type="image/webp" srcset="kuvat/pfl_hanskat_v2.webp 4004w,
+                            <source type="image/webp" srcset="kuvat/pfl_hanskat_v2.webp 4004w,
                                 kuvat/pfl_hanskat_v2_1280.webp 1280w,
                                 kuvat/pfl_hanskat_v2_640.webp 640w" sizes="100vw">
 
-                        <img src="kuvat/pfl_hanskat_v2.jpg" alt="PFL pfl-hanskat" width="4004" height="2860"
-                            fetchpriority="high">
+                            <img src="kuvat/pfl_hanskat_v2.jpg" alt="PFL pfl-hanskat" width="4004" height="2860"
+                                fetchpriority="high">
+                        </picture>
                         <figcaption>
                             Kuva: Ville Manninen
                         </figcaption>
-                    </picture>
+                    </figure>
                 </section>
             </article>
             <!-- Tähän tulee taulukot mestareista -->
@@ -157,9 +165,11 @@
                     <h4>Miehet</h4>
                     <table>
                         <thead>
-                            <th>Nimi</th>
-                            <th>Kansallisuus</th>
-                            <th>Painoluokka</th>
+                            <tr>
+                                <th>Nimi</th>
+                                <th>Kansallisuus</th>
+                                <th>Painoluokka</th>
+                            </tr>
                         </thead>
                         <tbody>
                             <tr>
@@ -204,9 +214,11 @@
                     <h4>Naiset</h4>
                     <table>
                         <thead>
-                            <th>Nimi</th>
-                            <th>Kansallisuus</th>
-                            <th>Painoluokka</th>
+                            <tr>
+                                <th>Nimi</th>
+                                <th>Kansallisuus</th>
+                                <th>Painoluokka</th>
+                            </tr>
                         </thead>
                         <tbody>
                             <tr>
@@ -227,35 +239,37 @@
         <!-- Sivupalkin kuvat. Kaikki kuvat on tekoälyllä tehtyjä. Ylin on puhtaasti pyydetty tekoälyltä, kaksi alempaa on minusta 5 vuoden takaa ja tekoälyllä muokattuja -->
         <!-- Sivupalkin kuvien kokoa myös pienennetty. -->
         <aside class="sivupalkki">
-            <picture>
-                <source type="image/avif" srcset="kuvat/pfl sivupalkki kuva_v2.avif 1024w,
-                            kuvat/pfl sivupalkki kuva_v2_640.avif 640w" sizes="100vw">
+            <figure>
+                <picture>
+                    <source type="image/avif" srcset="kuvat/pfl_sivupalkki_kuva_v2.avif 1024w,
+                            kuvat/pfl_sivupalkki_kuva_v2_640.avif 640w" sizes="100vw">
 
-                <source type="image/webp" srcset="kuvat/pfl sivupalkki kuva_v2.webp 1024w,
-                            kuvat/pfl sivupalkki kuva_v2_640.webp 640w" sizes="100vw">
+                    <source type="image/webp" srcset="kuvat/pfl_sivupalkki_kuva_v2.webp 1024w,
+                            kuvat/pfl_sivupalkki_kuva_v2_640.webp 640w" sizes="100vw">
 
-                <img src="kuvat/pfl sivupalkki kuva_v2.jpg" alt="PFL sivukuva" width="1024" height="1536"
-                    fetchpriority="high">
-            </picture>
-            <picture>
-                <source type="image/avif" srcset="kuvat/profiilikuva_v2.avif 1024w,
+                    <img src="kuvat/pfl_sivupalkki_kuva_v2.jpg" alt="PFL sivukuva" width="1024" height="1536"
+                        fetchpriority="high">
+                </picture>
+                <picture>
+                    <source type="image/avif" srcset="kuvat/profiilikuva_v2.avif 1024w,
                             kuvat/profiilikuva_v2_640.avif 640w" sizes="100vw">
 
-                <source type="image/webp" srcset="kuvat/profiilikuva_v2.webp 1024w,
+                    <source type="image/webp" srcset="kuvat/profiilikuva_v2.webp 1024w,
                             kuvat/profiilikuva_v2_640.webp 640w" sizes="100vw">
-                <img src="kuvat/profiilikuva_v2.jpg" alt="Ottelija sivukuva" width="1024" height="1536"
-                    fetchpriority="high">
-            </picture>
-            <picture>
-                <source type="image/avif" srcset="kuvat/profiilikuva2_v2.avif 1024w,
+                    <img src="kuvat/profiilikuva_v2.jpg" alt="Ottelija sivukuva" width="1024" height="1536"
+                        fetchpriority="high">
+                </picture>
+                <picture>
+                    <source type="image/avif" srcset="kuvat/profiilikuva2_v2.avif 1024w,
                             kuvat/profiilikuva2_v2_640.avif 640w" sizes="100vw">
 
-                <source type="image/webp" srcset="kuvat/profiilikuva2_v2.webp 1024w,
+                    <source type="image/webp" srcset="kuvat/profiilikuva2_v2.webp 1024w,
                             kuvat/profiilikuva2_v2_640.webp 640w" sizes="100vw">
-                <img src="kuvat/profiilikuva2_v2.jpg" alt="Toinen ottelija sivukuva" width="1024" height="1536"
-                    fetchpriority="high">
-            </picture>
-            <figcaption> Kuvat tehty tekoälyllä. Mallina minä monta vuotta sitten</figcaption>
+                    <img src="kuvat/profiilikuva2_v2.jpg" alt="Toinen ottelija sivukuva" width="1024" height="1536"
+                        fetchpriority="high">
+                </picture>
+                <figcaption> Kuvat tehty tekoälyllä. Mallina minä monta vuotta sitten</figcaption>
+            </figure>
         </aside>
     </div>
 

@@ -9,6 +9,8 @@
     <link rel="icon" href="kuvat/logo/icon.svg" type="image/svg+xml">
 </head>
 
+<!-- Koodi tarkastettu validator.w3.org. Kaikki error kohdat korjattu. Muutama warning jäi, jotka en kokenut merkittäviksi. -->
+
 <body>
     <header class="header">
         <section id="logo">
@@ -32,7 +34,7 @@
                     <a href="#muut-organisaatiot">Muut organisaatiot</a>
                     <ul class="pudotusvalikko-valikko">
                         <li><a href="karate-combat.html">Karate Combat</a></li>
-                        <li><a href="Ice Cage">Ice Cage</a></li>
+                        <li><a href="ice-cage">Ice Cage</a></li>
                     </ul>
                 </li>
                 <li><a href="lomake.html">Ehdota tapahtumia</a></li>
@@ -42,18 +44,20 @@
     <!-- Banneri rakentuu kuvasta ja päälle teksti. Bannerin kuvan olen itse piirtänyt Samsung Galaxy Tab S9 Penup sovelluksella -->
     <!-- Kuvien kokoa pienennetty ja eri skaalauksia kuvista. -->
     <section class="kc-banneri">
-        <picture>
-            <source type="image/avif" srcset="kuvat/kc_pit_v2.avif 1504w,
+        <figure>
+            <picture>
+                <source type="image/avif" srcset="kuvat/kc_pit_v2.avif 1504w,
                     kuvat/kc_pit_v2.avif 1280w,
                     kuvat/kc_pit_v2.avif 640w" sizes="100vw">
-            <source type="image/webp" srcset="kuvat/kc_pit_v2.webp 1504w,
-                    kuvat/kc_pit_v2.webp,
+                <source type="image/webp" srcset="kuvat/kc_pit_v2.webp 1504w,
+                    kuvat/kc_pit_v2.webp 1280w,
                     kuvat/kc_pit_v2.webp 640w" sizes="100vw">
-            <img src="kuvat/kc_pit_v2.jpg" alt="kc-areena" width="1504" height="986" fetchpriority="high">
+                <img src="kuvat/kc_pit_v2.jpg" alt="kc-areena" width="1504" height="986" fetchpriority="high">
+            </picture>
             <figcaption>Karate Combat areena
                 <p>Piirtänyt: Ville Manninen</p>
             </figcaption>
-        </picture>
+        </figure>
         <div class="banneri-teksti">
             <h1 id="banneri-otsikko">Karate Combat</h1>
             <p>Pystylajeista kiinnostuneille</p>
@@ -63,12 +67,14 @@
     <main class="main-kc">
         <article class="tapahtumat-container-kc">
             <section class="tulevat-kc">
-                <h3>Tulevat tapahtumat</h3>
+                <h2>Tulevat tapahtumat</h2>
                 <table>
                     <thead>
-                        <th>Tapahtuma</th>
-                        <th>Päivämäärä</th>
-                        <th>Kellonaika Suomessa</th>
+                        <tr>
+                            <th>Tapahtuma</th>
+                            <th>Päivämäärä</th>
+                            <th>Kellonaika Suomessa</th>
+                        </tr>
                     </thead>
                     <tbody>
                         <tr>
@@ -80,12 +86,14 @@
                 </table>
             </section>
             <section class="menneet-kc">
-                <h3>Menneet tapahtumat</h3>
+                <h2>Menneet tapahtumat</h2>
                 <table>
                     <thead>
-                        <th>Tapahtuma</th>
-                        <th>Päivämäärä</th>
-                        <th>Täältä löytyy tallenne</th>
+                        <tr>
+                            <th>Tapahtuma</th>
+                            <th>Päivämäärä</th>
+                            <th>Täältä löytyy tallenne</th>
+                        </tr>
                     </thead>
                     <tbody>
                         <tr>
@@ -168,21 +176,23 @@
             </section>
         </article>
         <section class="kc-varusteet-kuva">
-            <picture>
-                <source type="image/avif" srcset="kuvat/kc_vaatteet_v2.avif 2732w,
+            <figure>
+                <picture>
+                    <source type="image/avif" srcset="kuvat/kc_vaatteet_v2.avif 2732w,
                         kuvat/kc_vaatteet_v2_1280.avif 1280w,
                         kuvat/kc_vaatteet_v2_640.avif 640w" sizes="100vw">
 
-                <source type="image/webp" srcset="kuvat/kc_vaatteet_v2.webp 2732w,
+                    <source type="image/webp" srcset="kuvat/kc_vaatteet_v2.webp 2732w,
                         kuvat/kc_vaatteet_v2_1280.webp 1280w,
                         kuvat/kc_vaatteet_v2_640.webp 640w" sizes="100vw">
 
-                <img src="kuvat/kc_vaatteet_v2.jpg" alt="Karate Combat-vaatteet" width="2732" height="3142"
-                    fetchpriority="high">
+                    <img src="kuvat/kc_vaatteet_v2.jpg" alt="Karate Combat-vaatteet" width="2732" height="3142"
+                        fetchpriority="high">
+                </picture>
                 <figcaption>
                     Kuva: Ville Manninen
                 </figcaption>
-            </picture>
+            </figure>
         </section>
 
         <div class="mestarit-container-kc">
@@ -191,9 +201,11 @@
                 <h4>Miehet</h4>
                 <table>
                     <thead>
-                        <th>Nimi</th>
-                        <th>Kansallisuus</th>
-                        <th>Painoluokka</th>
+                        <tr>
+                            <th>Nimi</th>
+                            <th>Kansallisuus</th>
+                            <th>Painoluokka</th>
+                        </tr>
                     </thead>
                     <tbody>
                         <tr>
@@ -238,9 +250,11 @@
                 <h4>Naiset</h4>
                 <table>
                     <thead>
-                        <th>Nimi</th>
-                        <th>Kansallisuus</th>
-                        <th>Painoluokka</th>
+                        <tr>
+                            <th>Nimi</th>
+                            <th>Kansallisuus</th>
+                            <th>Painoluokka</th>
+                        </tr>
                     </thead>
                     <tbody>
                         <tr>
@@ -266,6 +280,7 @@
                     </tbody>
                 </table>
             </section>
+        </div>
     </main>
 
     <footer class="footer">

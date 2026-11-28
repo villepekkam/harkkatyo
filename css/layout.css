@@ -10,6 +10,8 @@ body {
     color: #222;
 }
 
+/* Koodi tarkastettu jigsaw.w3.org validaattorilla. Ei erroreita löytynyt. */
+
 /* Header ja footer pohjaväri #5f3232, koska punainen on lempivärini. Body väri 245, 245, 245, ei täysin valkoinen, mutta ei iske silmille*/
 /* Toinen ns. pääväri on sininen #394275 */
 /* Laitetaan otsikoiden fontit googlesta haetun Oswald fontin mukaisiksi */
@@ -17,7 +19,6 @@ body {
 /* ********************************************************************************************************************************************* 
 Yleiset kaikille sivustoille olevat asetukset
 ************************************************************************************************************************************************/
-
 
 h1,
 h2,
@@ -682,7 +683,6 @@ thead {
     /* Esittelyteksilaatikon peinentämistä sekä ostikon ja tekstiosan marginin pienentäminen jotta istuu nätimmin pieneen näyttöön */
     .esittely-teksti {
         font-size: 0.8rem;
-        padding: 10;
         max-height: 65%;
         overflow-y: auto;
     }
